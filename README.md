@@ -16,7 +16,7 @@ Xiaorui Zhao<sup>1</sup>, [Jian-Fang Hu](https://www.isee-ai.cn/~hujianfang/)<su
 </p>
 
 ## Updates
-* Dec 2026: Repository created. Code is coming soon.
+
 
 ## Overview
 <p align="justify">
