@@ -1,7 +1,7 @@
 <div align="center">
-<h2 align="center">Rotate to Merge: Uncovering and Resolving Subspace Conflicts<br>in Model Merging</h2>
+<h2 align="center"><img src="figures/icon.png" alt="icon" width="28" style="vertical-align: middle;">&nbsp; Rotate to Merge: Uncovering and Resolving Subspace Conflicts<br>in Model Merging</h2>
 
-Xiaorui Zhao<sup>1</sup>, Jian-Fang Hu<sup>1,†</sup>, [Wei-Hong Li](https://weihonglee.github.io/)<sup>2,†</sup>
+Xiaorui Zhao<sup>1</sup>, [Jian-Fang Hu](https://www.isee-ai.cn/~hujianfang/)<sup>1,†</sup>, [Wei-Hong Li](https://weihonglee.github.io/)<sup>2,†</sup>
 
 <sup>1</sup>Sun Yat-sen University &nbsp;&nbsp; <sup>2</sup>University of Bristol &nbsp;&nbsp; <sup>†</sup>Co-corresponding authors
 
@@ -41,7 +41,7 @@ Xiaorui Zhao<sup>1</sup>, Jian-Fang Hu<sup>1,†</sup>, [Wei-Hong Li](https://we
 Code and instructions will be released soon.
 
 ## Contact
-For any questions, please contact Xiaorui Zhao, Jian-Fang Hu or [Wei-Hong Li](https://weihonglee.github.io/).
+For any questions, please contact Xiaorui Zhao, [Jian-Fang Hu](https://www.isee-ai.cn/~hujianfang/) or [Wei-Hong Li](https://weihonglee.github.io/).
 
 ## Acknowledgements
 We thank the authors of [RobustMerge](https://github.com/AuroraZengfh/RobustMerge) and [DC-Merge](https://github.com/Tobeginwith/DC-Merge) for their source code.
